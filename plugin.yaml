@@ -1,0 +1,7 @@
+name: sidebar-spaces
+version: "1.0.0"
+description: Group your agents into spaces in the Hermes Desktop sidebar and switch between them with a click, a swipe or a shortcut.
+author: Mykyta Pavlenko
+license: MIT
+homepage: https://github.com/mktpavlenko/sidebar-spaces
+requires_hermes: ">=1.1.1"
